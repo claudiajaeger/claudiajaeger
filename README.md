@@ -2,7 +2,7 @@
 
 
 I'm a designer and junior developer from 🇸🇪. I recently worked at [Accenture Song](https://www.accenture.com/se-en/about/accenture-song-index) where I wore a lot of 🎩s. <br/>
-After spending some time in Tokyo, I'm now open to new full-time opportunities in Europe. ✨ 
+After spending some time in Tokyo, I'm now working as a developer and designer at [Capgemini](https://www.capgemini.com/se-en). ✨ 
 
 ### Some tools I use :seedling:
 
