@@ -1,9 +1,5 @@
 ## 👋 Hi! I'm Claudia :sunflower:
 
-
-I'm a designer and junior developer from 🇸🇪. I recently worked at [Accenture Song](https://www.accenture.com/se-en/about/accenture-song-index) where I wore a lot of 🎩s. <br/>
-After spending some time in Tokyo, I'm now working as a developer and designer at [Capgemini](https://www.capgemini.com/se-en) in Stockholm. ✨ 
-
 ### Some tools I use :seedling:
 
 <img alt="HTML5" src="https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white"/> <img alt="CSS3" src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white"/> <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/> <img alt="React" src="https://img.shields.io/badge/react%20-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=%2361DAFB"/> <img alt="TypeScript" src="https://img.shields.io/badge/typescript%20-%23007ACC.svg?&style=for-the-badge&logo=typescript&logoColor=white"/> <img alt="Adobe" src="https://img.shields.io/badge/adobe%20-%23FF0000.svg?&style=for-the-badge&logo=adobe&logoColor=white"/> <img alt="Figma" src="https://img.shields.io/badge/figma%20-%231d30c2.svg?&style=for-the-badge&logo=figma&logoColor=white"/> <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-7b3de0.svg?&style=for-the-badge&logo=visual-studio-code&logoColor=white"/> <img alt="Next.JS" src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
